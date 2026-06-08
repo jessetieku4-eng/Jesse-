@@ -1,0 +1,25 @@
+app.json
+package.json
+eas.json
+app/
+components/
+assets/
+{
+  "expo": {
+    "name": "Innovative Tunes",
+    "slug": "innovative-tunes"
+  }
+}
+{
+  "build": {
+    "preview": {
+      "distribution": "internal"
+    },
+    "production": {}
+  }
+
+{
+  "name": "innovative-tunes",
+  "version": "1.0.0",
+  "public": true
+}
